@@ -38,7 +38,7 @@ I research AI topics, explore new ideas, and connect them with my programming an
 | **Networking & the web** | TCP/IP · DNS · HTTP/HTTPS |
 | **Version control** | Git · GitHub |
 
-I’m also interested in **photography, cinematography, and visual storytelling** — how ideas are presented matters to me.
+I’m also interested in **3d visual storytelling** — how ideas are presented matters to me.
 
 ## Projects
 
